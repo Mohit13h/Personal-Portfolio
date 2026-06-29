@@ -1,0 +1,6 @@
+{
+  "name": "Personal Portfolio",
+  "description": "A premium, modern, fully responsive personal portfolio website with interactive light/dark modes, custom animations, testimonials slider, and contact forms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

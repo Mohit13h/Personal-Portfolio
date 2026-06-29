@@ -1,0 +1,73 @@
+%PDF-1.4
+1 0 obj
+<< /Title (Alex Carter Resume)
+   /Author (Alex Carter)
+   /Creator (Alex Carter PDF Generator)
+   /Producer (Professional PDF Engine)
+   /CreationDate (D:20260627120000Z) >>
+endobj
+2 0 obj
+<< /Type /Catalog
+   /Pages 3 0 R >>
+endobj
+3 0 obj
+<< /Type /Pages
+   /Kids [4 0 R]
+   /Count 1 >>
+endobj
+4 0 obj
+<< /Type /Page
+   /Parent 3 0 R
+   /MediaBox [0 0 612 792]
+   /Contents 5 0 R
+   /Resources << /Font << /F1 6 0 R >> >> >>
+endobj
+5 0 obj
+<< /Length 300 >>
+stream
+BT
+/F1 24 Tf
+72 712 Td
+(ALEX CARTER - SOFTWARE ENGINEER) Tj
+/F1 12 Tf
+0 -30 Td
+(San Francisco, CA | alex.carter@example.com | +1 (415) 555-2671) Tj
+0 -40 Td
+(EXPERience:) Tj
+0 -15 Td
+(  - Freelance Web Architect (2024 - Present)) Tj
+0 -15 Td
+(  - Associate Engineering Intern @ Nexus Tech Labs (2023 - 2024)) Tj
+0 -15 Td
+(  - Open Source Contributor (2021 - 2023)) Tj
+0 -30 Td
+(EDUCATION:) Tj
+0 -15 Td
+(  - B.S. in Computer Science (2020 - 2024)) Tj
+0 -30 Td
+(SKILLS:) Tj
+0 -15 Td
+(  - React, TypeScript, Node.js, Express, Tailwind CSS, PostgreSQL, AWS) Tj
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Font
+   /Subtype /Type1
+   /BaseFont /Helvetica >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000170 00000 n 
+0000000219 00000 n 
+0000000282 00000 n 
+0000000412 00000 n 
+0000000762 00000 n 
+trailer
+<< /Size 7
+   /Root 2 0 R >>
+startxref
+827
+%%EOF
